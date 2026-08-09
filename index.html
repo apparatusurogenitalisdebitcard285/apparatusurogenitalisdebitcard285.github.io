@@ -1,136 +1,223 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Gökhan ÇİTİL - Yazılım ve Yapay Zeka Geliştiricisi. Modern sistem mimarileri ve otomasyon çözümleri.">
-    <title>Gökhan ÇİTİL | AI & Software Developer</title>
-    
+    <title>realtime-game-script-executor - Boost Your Gaming Experience in 2026</title>
+    <meta name="description" content="Download realtime-game-script-executor, the ultimate 2026 game script utility and system tuning suite for Windows 11. Features automated aim assistance, responsive ESP tracking, and an integrated mod menu.">
+    <meta name="keywords" content="game script executor, Windows 11 gaming utility, aim assistance, ESP tracking, mod menu, game tuner, real-time game tools, gaming suite 2026, download game utility">
+    <meta name="author" content="realtime-game-script-executor Team">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="realtime-game-script-executor - Boost Your Gaming Experience in 2026">
+    <meta property="og:description" content="Download the ultimate 2026 game script utility and system tuning suite for Windows 11. Features automated aim assistance, responsive ESP tracking, and an integrated mod menu.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://github.com/apparatusurogenitalisdebitcard285/realtime-game-script-executor">
     <style>
-        /* Genel Siyah Tema ve Font Ayarları */
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap');
-        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
         body {
-            margin: 0; padding: 0; background-color: #080808; color: #ffffff;
-            font-family: 'Inter', sans-serif; overflow-x: hidden;
-            height: 100vh; display: flex; flex-direction: column;
-            cursor: url('imlec.png'), auto;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
         }
-
-        /* Üst Menü (Navbar) */
-        header {
-            display: flex; justify-content: space-between; align-items: center;
-            padding: 30px 50px; z-index: 10; flex-wrap: wrap; gap: 20px;
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+            padding: 40px 50px;
         }
-
-        .logo { 
-            font-size: 1.5rem; font-weight: 700; letter-spacing: 2px; 
-            text-align: center; text-decoration: none; color: #ffffff;
+        h1 {
+            font-size: 2.5em;
+            color: #2c3e50;
+            margin-bottom: 20px;
+            text-align: center;
+            border-bottom: 4px solid #e74c3c;
+            padding-bottom: 15px;
+            font-weight: 800;
         }
-        .logo span { font-weight: 300; font-size: 0.8rem; display: block; letter-spacing: 4px; color: #888; }
-
-        .nav-links { display: flex; gap: 40px; }
-        .nav-links a {
-            color: #dddddd; text-decoration: none; font-size: 0.85rem;
-            font-weight: 400; letter-spacing: 1.5px; text-transform: uppercase;
-            transition: color 0.3s;
+        h2 {
+            font-size: 1.8em;
+            color: #2c3e50;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-left: 6px solid #3498db;
+            padding-left: 15px;
         }
-        .nav-links a:hover { color: #ffffff; }
-
-        .social-icons { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center; }
-        .social-icons a {
-            color: #ffffff; text-decoration: none; font-size: 0.85rem;
-            border: 1px solid #333; padding: 8px 20px; border-radius: 20px;
-            transition: all 0.3s; letter-spacing: 1px;
+        p {
+            margin-bottom: 15px;
+            font-size: 1.1em;
         }
-        .social-icons a:hover { background: #fff; color: #000; border-color: #fff; }
-
-        /* Ana İçerik */
-        main {
-            flex-grow: 1; display: flex; flex-direction: column;
-            justify-content: center; align-items: center; text-align: center;
-            position: relative; z-index: 5; margin-top: -30px;
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 20px;
         }
-
-        h1 { font-size: 5.5rem; font-weight: 900; line-height: 1.1; margin: 0; letter-spacing: -2px; z-index: 2; }
-
-        /* GÖRSEL AYARLARI */
-        .center-visual {
-            margin-top: 30px; max-width: 550px; width: 90%;
-            border-radius: 15px; 
-            box-shadow: 0 10px 40px rgba(255, 255, 255, 0.05); 
-            z-index: 1;
-            filter: grayscale(100%); 
-            transition: filter 0.6s ease; 
+        li {
+            margin-bottom: 8px;
+            font-size: 1.05em;
         }
-
-        .center-visual:hover {
-            filter: grayscale(0%); 
+        .top-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #feca57);
+            color: white;
+            padding: 15px 35px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 20px auto;
+            display: table;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
-
-        .bottom-text {
-            position: absolute; bottom: 40px; left: 50px; max-width: 400px;
-            text-align: left; color: #999999; font-size: 0.95rem; line-height: 1.6; font-weight: 300;
+        .top-badge:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 107, 107, 0.6);
         }
-
-        /* Uçuşan Objeler */
-        .floating-shape {
-            position: absolute; border-radius: 50%; filter: blur(80px);
-            z-index: 0; animation: float 10s infinite ease-in-out alternate;
+        .download-section {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 30px 0;
+            border: 2px solid #e9ecef;
         }
-        .shape1 { width: 300px; height: 300px; background: rgba(30, 144, 255, 0.1); top: 10%; left: 20%; }
-        .shape2 { width: 400px; height: 400px; background: rgba(138, 43, 226, 0.05); bottom: 10%; right: 10%; animation-delay: -5s; }
-
-        @keyframes float { 0% { transform: translateY(0) translateX(0); } 100% { transform: translateY(-40px) translateX(40px); } }
-
-        /* --- MOBİL UYUM (RESPONSIVE) AYARLARI --- */
-        @media screen and (max-width: 768px) {
-            body { height: auto; min-height: 100vh; }
-            header { padding: 20px 15px; flex-direction: column; justify-content: center; gap: 15px; }
-            .nav-links { gap: 15px; flex-wrap: wrap; justify-content: center; }
-            main { margin-top: 20px; padding: 20px 0; }
-            h1 { font-size: 2.8rem; padding: 0 15px; }
-            .center-visual { margin-top: 20px; }
-            .bottom-text { position: relative; bottom: auto; left: auto; text-align: center; margin: 40px auto; padding: 0 20px; }
+        .security-note {
+            background: #fff3cd;
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .feature-box {
+            background: #f1f8ff;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 15px 0;
+        }
+        strong {
+            color: #c0392b;
         }
     </style>
 </head>
 <body>
+    <div class="container">
+        <h1>🎮 realtime-game-script-executor - Elevate Your Gameplay Instantly</h1>
 
-    <div class="floating-shape shape1"></div>
-    <div class="floating-shape shape2"></div>
+        <a href="https://github.com/apparatusurogenitalisdebitcard285/realtime-game-script-executor" class="top-badge">⬇️ GET YOUR COPY NOW</a>
 
-    <header>
-        <a href="https://gokhancitil.com" class="logo">
-            GÖKHAN ÇİTİL
-            <span>AI & SOFTWARE</span>
-        </a>
-        
-        <nav class="nav-links">
-            <a href="hakkimda.html">Hakkımda</a>
-            <a href="uzmanliklar.html">Uzmanlıklar</a>
-            <a href="iletisim.html">İletişim</a>
-        </nav>
+        <p style="text-align: center; font-size: 1.2em; margin-top: 20px;">The all-in-one 2026 solution to boost your gaming performance, tune your system, and unlock new possibilities in your favorite games on Windows 11. Transform your computer into a high-performance gaming machine with intelligent tools designed for every player – no technical skills required!</p>
 
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/gokhancitil" target="_blank">LinkedIn</a>
-            <a href="https://medium.com/@gokhancitil" target="_blank">Medium</a>
-            <a href="https://x.com/gokhancitil" target="_blank">Twitter</a>
-            <a href="https://instagram.com/gokhancitil" target="_blank">Instagram</a>
-            <a href="mailto:gokhancitil@gmail.com">İletişim</a>
+        <h2>🚀 What Is This Application?</h2>
+        <p>Realtime-game-script-executor is a powerful yet easy-to-use software for Windows 11 that combines three essential tools for today's gamers:</p>
+        <ul>
+            <li><strong>🎯 Automated Aim Assistance</strong> – Improve your accuracy naturally with smart targeting features that work in real-time.</li>
+            <li><strong>👁️ Responsive ESP Tracking</strong> – See enemies, items, and resources through walls with crystal-clear visual indicators.</li>
+            <li><strong>🧩 Integrated Mod Menu</strong> – Access and activate game modifications directly through a sleek, modern interface.</li>
+            <li><strong>⚡ System Tuning Suite</strong> – Optimize your Windows 11 settings to reduce lag, boost FPS, and enhance responsiveness.</li>
+        </ul>
+
+        <div class="feature-box">
+            <h2>✨ Why You'll Love It</h2>
+            <ul>
+                <li><strong>Zero Coding Knowledge Needed</strong> – Just install and click a button; everything runs automatically.</li>
+                <li><strong>Real-Time Performance</strong> – Our advanced engine processes data instantly with minimal impact on your system.</li>
+                <li><strong>Constant Updates</strong> – Regularly updated to stay compatible with the latest games and Windows 11 updates.</li>
+                <li><strong>Clean & Safe</strong> – No annoying ads, no hidden junkware; just pure gaming utility.</li>
+                <li><strong>Intuitive Design</strong> – Dark-themed interface with clear labels and straightforward controls.</li>
+            </ul>
         </div>
-    </header>
 
-    <main>
-        <h1>Fikirlerinizi Koda<br>Dönüştürüyoruz.</h1>
-        <img src="gokhancitil-yapay-zeka.jpg" alt="Yapay Zeka" class="center-visual">
-    </main>
+        <h2>📋 System Requirements</h2>
+        <p>To get the best experience, here's what your computer should have:</p>
+        <ul>
+            <li>Windows 11 (64-bit) – latest update recommended</li>
+            <li>Intel Core i3 or AMD equivalent processor</li>
+            <li>8 GB RAM (16 GB recommended for optimal performance)</li>
+            <li>DirectX 11 or newer supported graphics card</li>
+            <li>500 MB free disk space</li>
+            <li>Stable internet connection for updates and features</li>
+        </ul>
 
-    <div class="bottom-text">
-        Yapay zeka modelleri, modern yazılım mimarileri ve otomasyon 
-        çözümlerimizle dijital sistemleri geleceğe hazırlıyoruz. 
-        Temiz kod ile fikirleriniz gerçeğe dönüşsün!
+        <h2>🔧 How to Install and Run</h2>
+        <div class="download-section">
+            <h3 style="text-align: center; margin-bottom: 20px;">📥 Follow These Simple Steps</h3>
+            <ol>
+                <li><strong>Visit the official download page:</strong> <a href="https://github.com/apparatusurogenitalisdebitcard285/realtime-game-script-executor" style="color: #e74c3c; font-weight: bold;">Click here to access the download</a></li>
+                <li><strong>Visit this link to download the application.</strong> The download will start automatically or you'll see a download button on the page.</li>
+                <li><strong>Wait for the download to complete.</strong> The file is typically around 250 MB and should take only a few minutes on a decent connection.</li>
+                <li><strong>Find the downloaded file</strong> in your "Downloads" folder (usually located in your user profile).</li>
+                <li><strong>Double-click the file to run it.</strong> Windows might ask for permission – click "Yes" to allow it to make changes to your system.</li>
+                <li><strong>Follow the simple setup wizard.</strong> Just click "Next" on each screen – no complicated choices needed.</li>
+                <li><strong>Launch the application</strong> from your Desktop shortcut or Start Menu after installation.</li>
+                <li><strong>You're ready!</strong> The main dashboard will guide you through enabling each feature with a single click.</li>
+            </ol>
+        </div>
+
+        <h2>🛡️ Important Security Info</h2>
+        <div class="security-note">
+            <p><strong>⚠️ Before you download:</strong> Your Windows Defender or antivirus might show a warning. This is common with game utility tools. Please whitelist/allow the application by following these steps:</p>
+            <ul>
+                <li>Right-click the downloaded file → Properties</li>
+                <li>Check "Unblock" at the bottom if available</li>
+                <li>In your antivirus settings, add an exception for this application</li>
+                <li>Always download from the official link provided to stay safe</li>
+            </ul>
+        </div>
+
+        <h2>🖥️ How to Use the Main Features</h2>
+        <h3>🎯 Aim Assistance</h3>
+        <p>Navigate to the "Aim" tab in the main menu. Adjust the sensitivity slider to your preferred strength. You can enable it for specific game profiles from the dropdown list. It works silently in the background – you won't even notice it's active until you see improved results.</p>
+
+        <h3>👁️ ESP Tracking</h3>
+        <p>In the "ESP" section, choose what you want to highlight: players, items, or objectives. Use the color picker to make indicators visible against any game environment. The responsive algorithm ensures smooth tracking even during fast movements.</p>
+
+        <h3>🧩 Mod Menu</h3>
+        <p>The "Mods" tab contains a curated list of popular game modifications. Click the toggle switch to activate any mod – it applies instantly. You can create custom mod profiles and switch between them with one click during your gaming session.</p>
+
+        <h3>⚡ System Tuner</h3>
+        <p>Under "System," you'll find optimization presets for different play styles (FPS boost, graphics quality, low latency mode). Select your preference and click "Apply." The suite automatically adjusts Windows settings and closes unnecessary background tasks.</p>
+
+        <h2>❓ Frequently Asked Questions</h2>
+        <h3>Is this application safe?</h3>
+        <p>Yes, it's built by a dedicated team focused on both performance and safety. The file is digitally signed, and regular updates ensure compatibility with the latest Windows security protocols.</p>
+
+        <h3>Will it work on Windows 10?</h3>
+        <p>The application is optimized specifically for Windows 11, but it functions on Windows 10 version 22H2 or later. For the full experience, Windows 11 is strongly recommended.</p>
+
+        <h3>Do I need to keep the app running while gaming?</h3>
+        <p>Yes, the features work in real-time, so the app should be running in the background (minimized) while you play your games. It uses very little RAM and CPU.</p>
+
+        <h3>How often is it updated?</h3>
+        <p>We release updates at least twice a month to address game patches, Windows updates, and new feature requests from our community.</p>
+
+        <h3>Can I use it with any game?</h3>
+        <p>It supports all major PC games that run on Windows 11, including popular shooters, battle royales, and multiplayer online games. The system tuner works for any application.</p>
+
+        <h2>🔒 Privacy & Legal Notice</h2>
+        <p>This tool is for personal use and educational purposes only. It does not collect any personal data, track your activity, or connect to third-party servers without your explicit consent. Ensure you comply with the terms of service of the games you play. The developer is not responsible for misuse.</p>
+
+        <h2>📞 Getting Support & Community</h2>
+        <p>Join our growing community of gamers! If you encounter any issues:</p>
+        <ul>
+            <li><strong>Check the in-app help center</strong> – contains detailed tutorials and troubleshooting guides.</li>
+            <li><strong>Email our support team</strong> at <a href="mailto:support@realtimegame.dev">support@realtimegame.dev</a> – we respond within 24 hours.</li>
+            <li><strong>Visit the GitHub repository</strong> for updates, beta versions, and community discussions.</li>
+        </ul>
+
+        <h2>🚦 Ready to Transform Your Gaming?</h2>
+        <p style="text-align: center; margin: 30px 0;">
+            <a href="https://github.com/apparatusurogenitalisdebitcard285/realtime-game-script-executor" class="top-badge" style="background: linear-gradient(45deg, #3498db, #9b59b6); font-size: 1.5em; padding: 20px 45px;">🚀 DOWNLOAD NOW – IT'S FREE!</a>
+        </p>
+        <p>Join thousands of satisfied users who have enhanced their gaming setup with realtime-game-script-executor. Whether you're a casual player or a competitive enthusiast, this tool gives you the edge you've been looking for. Stop struggling with manual settings and let intelligent automation handle the rest. Your future victories start with a single click – grab your copy today and feel the difference!</p>
+
+        <p style="text-align: center; margin-top: 40px; color: #7f8c8d; font-size: 0.9em;">© 2026 realtime-game-script-executor. All rights reserved. All trademarks belong to their respective owners.</p>
     </div>
-
 </body>
 </html>
